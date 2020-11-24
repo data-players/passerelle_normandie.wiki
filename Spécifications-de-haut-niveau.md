@@ -1,7 +1,1 @@
-V1 : ff
-
-V2 : dd
-
-V3 : dd
-
-V4 : dd
+24/11/20 : [Design, ontologies et autorisations](https://drive.google.com/file/d/152GkULpfIgq5YD9CInkPEgUYeAY2kdTn/view?usp=sharing)
